@@ -1,5 +1,5 @@
 # J2Job — Resume Studio
-An evidence-based resume and application builder by ACES Intelligence.
+An evidence-based resume and application builder by ACES Intelligence, available at [j2job.vercel.app](https://j2job.vercel.app).
 
 ## Features
 - Enter any job description, name, contact information, experience, education, certifications and skills.
@@ -15,15 +15,15 @@ An evidence-based resume and application builder by ACES Intelligence.
 - Fictional demo works without credentials.
 
 ## Vercel deployment
-This standalone app lives at the root of the `J2wa/j2job` repository.
-1. Import `J2wa/j2job` into a **new** Vercel project.
+The existing project is `j2job` in the `aces-intelligence` Vercel team.
+1. Use the [J2wa/j2job](https://github.com/J2wa/j2job) source for this project.
 2. Set production branch to `main`.
 3. Set **Root Directory** to `.` (the repository root); framework **Next.js**; Node.js **24.x**.
 4. Add `APP_ACCESS_PASSWORD`: a unique password of at least 12 characters.
 5. Add any of `OPENROUTER_API_KEY`, `GEMINI_API_KEY`, `OPENAI_API_KEY` or their plural key pools. Resume generation detects configured providers automatically.
 6. Deploy. Select **Unlock AI workspace** and enter your access password.
 7. Configure appropriate provider spend limits: a successful kit normally runs three model calls; fallback attempts can add calls and cost.
-Use a new project, not the existing j2viddd production project. The app does not need GitHub credentials at runtime.
+GitHub provides deployment source. Runtime credentials are limited to the configured app and AI providers.
 
 `withEve` compiles the coach routes and durable workflow integration. For CLI provisioning:
 ```sh
